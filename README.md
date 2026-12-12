@@ -1,0 +1,2 @@
+# Cardiovascular-Disease-Status-Associations-with-Health-and-Lifestyle-Factors
+The project examines the association between health and lifestyle factors and cardiovascular disease using 9,000 patient records. Using SPSS, it applies exploratory data analysis, t-tests, Pearson correlation, chi-square tests, effect size estimation and sensitivity analysis to identify significant health-related differences and support prevention.
